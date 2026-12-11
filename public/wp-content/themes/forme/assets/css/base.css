@@ -1,0 +1,54 @@
+@layer base {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        min-width: 320px;
+        background: var(--palette-paper);
+        color: var(--palette-ink);
+        font-family: var(--font-main-family);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    button,
+    input,
+    textarea {
+        font: inherit;
+    }
+
+    button {
+        cursor: pointer;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    p {
+        padding: 0;
+    }
+
+    li{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+}

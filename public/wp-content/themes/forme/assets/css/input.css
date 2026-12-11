@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@import "./tokens.css";
+@import "./base.css";
+@import "./components.css";
+@import "./sections.css";
+@import "./main.css";
+
+@source "../../**/*.php";
+@source "../js/**/*.js";
+
+@source "../../../../plugins/forme-collection";
+@source "../../../../plugins/forme-selected";

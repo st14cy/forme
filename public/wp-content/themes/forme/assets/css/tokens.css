@@ -1,0 +1,26 @@
+
+@import "./variables.css";
+
+@theme {
+    /* Брейкпоинты */
+    --breakpoint-sm: 390px;
+    --breakpoint-md: 834px;
+    --breakpoint-lg: 1440px;
+}
+
+@theme inline {
+    /* Цвета */
+    --color-ink: var(--palette-ink);
+    --color-paper: var(--palette-paper);
+    --color-acidlime: var(--palette-acidlime);
+    --color-electricblue: var(--palette-electricblue);
+    --color-softpeach: var(--palette-softpeach);
+    --color-muted: var(--palette-muted);
+
+    /* Шрифты */
+    --font-main: var(--font-main-family);
+
+}
+
+/* Глобальные стили */
+

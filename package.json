@@ -1,0 +1,18 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tailwindcss -i ./public/wp-content/themes/forme/assets/css/input.css -o ./public/wp-content/themes/forme/assets/css/output.css --watch",
+    "build": "tailwindcss -i ./public/wp-content/themes/forme/assets/css/input.css -o ./public/wp-content/themes/forme/assets/css/output.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
