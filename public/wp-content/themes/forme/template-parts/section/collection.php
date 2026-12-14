@@ -9,7 +9,7 @@
         ]) ?>
 
         <?php while ($collection->have_posts()) : $collection->the_post(); ?>
-            <?php get_template_part('template-parts/collection-card', get_post_type()); ?>
+            <?php get_template_part('template-parts/components/collection-card', get_post_type()); ?>
         <?php endwhile; ?>
 
         <?php wp_reset_postdata(); ?>
